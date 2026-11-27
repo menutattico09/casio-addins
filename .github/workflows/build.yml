@@ -7,7 +7,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        app: [matematica, orologio]
+        app: [matematica, orologio, chimica]
     steps:
       - uses: actions/checkout@v4
 
