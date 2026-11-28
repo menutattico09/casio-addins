@@ -14,6 +14,8 @@ jobs:
             nome: Orologio
           - app: chimica
             nome: Chimica
+          - app: sparatutto
+            nome: Sparatutto
     steps:
       - uses: actions/checkout@v4
 
