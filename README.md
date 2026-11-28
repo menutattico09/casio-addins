@@ -1,5 +1,15 @@
 # Casio fx-CG50 Add-ins
 
+## Autore e sviluppo
+
+Progetto ideato e sviluppato da **Nico**.
+
+- Sito web: [Nico Web Develop](https://nico-web-develop.netlify.app/)
+- GitHub: [@menutattico09](https://github.com/menutattico09)
+- GitHub: [@nico.webdevelop09](https://github.com/nicowebdevelop09).
+- Contatto: [nico.webdevelop@gmail.com](mailto:nico.webdevelop@gmail.com)
+
+
 Quattro programmi creati da zero per la calcolatrice grafica **Casio fx-CG50**: matematica, chimica, un orologio con cronometro e timer, e un gioco sparatutto. Sono veri add-in (`.g3a`) che compaiono nel menu principale come le app originali.
 
 > Progetto in sviluppo: se trovi un errore o hai un'idea, apri una segnalazione nella scheda **Issues**.
@@ -75,6 +85,3 @@ casio-addins/
 
 Provato sulla **Casio fx-CG50**. Altri modelli con lo stesso sistema grafico potrebbero funzionare, ma non sono stati verificati.
 
-## Autore
-
-Creato da **[il tuo nome]**. Idee, commenti e suggerimenti sono benvenuti.
